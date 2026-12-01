@@ -21,6 +21,10 @@ export default function StudyPlan() {
   useEffect(() => { setToday(todayKST()); }, []);
 
   const keys = Object.keys(subjects) as Subject[];
+  const days = Array.from(new Set(plan.map((item) => item.date))).map((date) => ({
+    date,
+    items: plan.filter((item) => item.date === date),
+  }));
   return (
     <section className="block plan" id="plan" aria-labelledby="plan-title">
       <div className="wrap">
@@ -60,25 +64,29 @@ export default function StudyPlan() {
         </div>
 
         <ol className="plan-days">
-          {plan.map((day, index) => {
-            const { month, day: number, weekday } = dateParts(day.date);
-            const state = today ? (day.date < today ? 'past' : day.date === today ? 'today' : 'upcoming') : 'upcoming';
+          {days.map((group) => {
+            const { month, day: number, weekday } = dateParts(group.date);
+            const state = today ? (group.date < today ? 'past' : group.date === today ? 'today' : 'upcoming') : 'upcoming';
             return (
-              <li className="plan-day" key={`${day.date}-${day.subject}-${index}`} data-state={state} data-s={day.subject} data-kind={day.kind ?? 'study'}>
+              <li className="plan-day" key={group.date} data-state={state}>
                 <div className="plan-date">
                   <strong>{String(number).padStart(2, '0')}</strong>
                   <span>{month}월 · {weekday}</span>
                   {state === 'today' && <em>오늘</em>}
                 </div>
                 <div className="plan-day-content">
-                  <div className="plan-day-heading">
-                    <span className="plan-subject">{subjects[day.subject].name}</span>
-                    {day.kind === 'exam' && <span className="plan-chip exam">시험</span>}
-                    {day.kind === 'review' && <span className="plan-chip review">직전 정리</span>}
-                    <span className="plan-amount">{day.amount}</span>
-                  </div>
-                  <strong>{day.title}</strong>
-                  {day.note && <p>{day.note}</p>}
+                  {group.items.map((day, index) => (
+                    <article className="plan-event" key={`${day.subject}-${day.kind ?? 'study'}-${index}`} data-s={day.subject} data-kind={day.kind ?? 'study'}>
+                      <div className="plan-day-heading">
+                        <span className="plan-subject">{subjects[day.subject].name}</span>
+                        {day.kind === 'exam' && <span className="plan-chip exam">시험</span>}
+                        {day.kind === 'review' && <span className="plan-chip review">직전 정리</span>}
+                        <span className="plan-amount">{day.amount}</span>
+                      </div>
+                      <strong>{day.title}</strong>
+                      {day.note && <p>{day.note}</p>}
+                    </article>
+                  ))}
                 </div>
               </li>
             );
