@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { plan, rationale, subjects, workload, type Subject } from './plan';
+import { plan, rationale, sleepPlan, subjects, workload, type Subject } from './plan';
 
 const weekdays = ['일', '월', '화', '수', '목', '금', '토'];
 
@@ -84,6 +84,19 @@ export default function StudyPlan() {
             );
           })}
         </ol>
+
+        <section className="plan-sleep" aria-labelledby="plan-sleep-title">
+          <div className="plan-sleep-head">
+            <span className="plan-kicker">SLEEP TRANSITION</span>
+            <h3 id="plan-sleep-title">수면 패턴 전환</h3>
+            <p>신규 진도 기간에는 야간형 생활을 유지하고, 첫 시험 전부터 시험 시간대에 맞춥니다.</p>
+          </div>
+          <ol>
+            {sleepPlan.map((item, index) => (
+              <li key={item}><span>{String(index + 1).padStart(2, '0')}</span><p>{item}</p></li>
+            ))}
+          </ol>
+        </section>
 
         <section className="plan-rationale" aria-labelledby="plan-rationale-title">
           <div className="plan-rationale-head">
