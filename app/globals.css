@@ -1476,3 +1476,28 @@ section.block.plan { padding-top: 88px; }
 @media (max-width: 760px) {
   .plan-sleep { grid-template-columns: 1fr; gap: 20px; }
 }
+
+
+.plan-day { --c: var(--accent-text); }
+.plan-day-content { gap: 0; }
+.plan-event {
+  --c: var(--accent-text);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+  padding: 2px 0 12px;
+}
+.plan-event + .plan-event {
+  padding-top: 12px;
+  border-top: 1px solid var(--hairline);
+}
+.plan-event[data-s='dyn'] { --c: var(--s-dyn); }
+.plan-event[data-s='math'] { --c: var(--s-math); }
+.plan-event[data-s='fluid'] { --c: var(--s-fluid); }
+.plan-event[data-kind='exam'] { padding: 10px 12px; border-radius: 9px; background: var(--wash); }
+.plan-event[data-kind='exam'] + .plan-event { margin-top: 10px; }
+.plan-event .plan-subject { color: var(--c); }
+.plan-event > strong { font-size: 16px; line-height: 23px; font-weight: 600; letter-spacing: -.2px; }
+.plan-event > p { color: var(--mute); font-size: 12px; line-height: 18px; }
