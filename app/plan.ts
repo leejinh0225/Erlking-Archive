@@ -29,11 +29,13 @@ export const plan: PlanDay[] = [
   { date: '2026-12-10', subject: 'dyn', title: 'Lecture 14 → Lecture 16 · 평면 운동의 일과 에너지·자이로스코픽 운동', amount: '93 + 45장 · 138장' },
   { date: '2026-12-11', subject: 'fluid', title: 'Lecture 11 → Lecture 12 → Lecture 14 · 외부유동·포텐셜 유동', amount: '29 + 19 + 33쪽 · 81쪽' },
   { date: '2026-12-12', subject: 'dyn', title: 'Lecture 15 · 평면 운동의 충격량과 운동량', amount: '106장' },
-  { date: '2026-12-13', subject: 'dyn', title: '기말 직전 정리 · 예제·족보·오답', amount: '동역학만', kind: 'review' },
-  { date: '2026-12-14', subject: 'dyn', title: '동역학 기말고사', amount: '월요일 배치 예상 · 09:00 가정', kind: 'exam', note: '중간고사 요일·시간을 기준으로 한 추정' },
-  { date: '2026-12-15', subject: 'math', title: '기말 직전 정리 · 예제·족보·오답', amount: '공업수학만', kind: 'review' },
-  { date: '2026-12-16', subject: 'fluid', title: '공업수학 기말(10:30) · 이후 유체 기말 직전 정리', amount: '자습 과목은 유체 한 과목만', kind: 'review', note: '공업수학 시험은 공식 일정이며, 시험 후 자습은 유체만 진행' },
-  { date: '2026-12-17', subject: 'fluid', title: '유체역학 기말고사', amount: '목요일 배치 예상 · 13:00 가정', kind: 'exam', note: '중간고사 요일·시간을 기준으로 한 추정' },
+  { date: '2026-12-13', subject: 'dyn', title: '동역학 · 기말 직전 정리', amount: '강의 예제 재풀이 · 족보 · 오답', kind: 'review' },
+  { date: '2026-12-14', subject: 'dyn', title: '동역학 기말고사', amount: '09:00 예상', kind: 'exam', note: '월요일 배치 및 중간고사 시간 기준 추정' },
+  { date: '2026-12-14', subject: 'fluid', title: '유체역학 · 기말 직전 정리', amount: '시험 종료 후 · 강의 예제 · 족보 · 오답', kind: 'review' },
+  { date: '2026-12-15', subject: 'math', title: '공업수학 II · 기말 직전 정리', amount: '강의 예제 재풀이 · 족보 · 오답', kind: 'review' },
+  { date: '2026-12-16', subject: 'math', title: '공업수학 II 기말고사', amount: '10:30–11:45 · 기계동 114호', kind: 'exam', note: '공식 확정' },
+  { date: '2026-12-16', subject: 'fluid', title: '유체역학 · 기말 직전 정리', amount: '공수 시험 종료 후 · 강의 예제 · 족보 · 오답', kind: 'review' },
+  { date: '2026-12-17', subject: 'fluid', title: '유체역학 기말고사', amount: '13:00 예상', kind: 'exam', note: '목요일 배치 및 중간고사 시간 기준 추정' },
 ];
 
 export const workload = [
@@ -57,6 +59,6 @@ export const rationale = [
 export const sleepPlan = [
   '12월 3–12일: 평소 야간형 패턴을 유지한다. 오전 수업과 오후 수면은 그대로 두고, 주말은 기존처럼 조금 더 유동적으로 운용한다.',
   '12월 12일 저녁부터 시험 모드로 전환한다. 평소 기상 시점부터 다음 날 저녁까지 깨어 있는 방식으로 낮 활동 시간대를 만들고, 12월 13일 저녁에는 10–12시간 수면을 확보해 12월 14일 오전 동역학 시험에 맞춘다.',
-  '12월 14일 시험 후에는 밤까지 깨어 있다가 취침해 12월 15일 공수 학습을 낮 시간에 진행하고, 15일 밤 다시 충분히 자서 16일 10:30 시험에 맞춘다.',
+  '12월 14일 동역학 시험 후에는 유체 기말 준비를 진행한다. 저녁에 수면한 뒤 12월 15일 공수 학습은 낮 시간에 진행하고, 15일 밤 다시 충분히 자서 16일 10:30 시험에 맞춘다.',
   '12월 16일 공수 시험 후에는 유체만 공부하고, 그날 밤 수면해 17일 유체 시험에 맞춘다. 24시간 이상 깨어 있는 전환을 반복하기보다 시험 전 수면 확보를 우선한다.',
 ];
