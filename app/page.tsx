@@ -35,7 +35,7 @@ const projects = [
     title: 'ROT3U Body Control',
     repo: 'Rot3u-body-control',
     date: '2026.10.05',
-    description: '웹캠 몸동작으로 ROT3U 로봇팔을 조종하는 Windows 도구입니다. 가상 팔 연습, Arduino 실물 제어, 서보 시험과 원점 기록을 지원합니다',
+    description: '웹캠 몸동작으로 ROT3U 로봇팔을 조종하는 Windows 도구입니다. 가상 팔 연습, Arduino 실물 제어, 서보 시험과 원점 기록 지원',
     href: 'https://github.com/leejinh0225/Rot3u-body-control',
   },
   {
@@ -51,7 +51,7 @@ const projects = [
     title: 'PnP Study · 중단',
     repo: '2026-pnp-study',
     date: '2026.07.27',
-    description: 'ROS 2, Gazebo, MoveIt 2와 RGB-D 카메라를 활용한 픽앤플레이스 스터디의 실습 가이드와 진행 기록입니다',
+    description: 'ROS 2, Gazebo, MoveIt 2와 RGB-D 카메라를 활용한 픽앤플레이스 스터디의 실습 가이드와 진행 기록. Session 1~2 진행 후 중단',
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-pnp-study',
   },
   {
