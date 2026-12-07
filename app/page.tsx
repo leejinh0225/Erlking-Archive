@@ -316,7 +316,7 @@ export default function Home() {
                 로봇 프로젝트
               </h2>
               <p data-reveal style={order(1)}>
-                동아리와 개인으로 진행한 로봇 프로젝트 저장소. GitHub 저장소 개설 시각 기준 최신순이며, 날짜는 한국 시간 기준 개설일.
+                동아리와 개인으로 진행한 로봇 프로젝트를 모았습니다.
               </p>
             </div>
             <div className="rows">
@@ -349,7 +349,7 @@ export default function Home() {
                 고등학교 프로젝트
               </h2>
               <p data-reveal style={order(1)}>
-                충북과학고 재학 중 진행해 대회에 출품했던 프로젝트. 날짜는 한국 시간 기준 저장소 개설일.
+                충북과학고 재학 중 진행해 전국학생과학발명품경진대회에 출품했던 프로젝트.
               </p>
             </div>
             <div className="rows">
@@ -382,7 +382,7 @@ export default function Home() {
                 개인 도구
               </h2>
               <p data-reveal style={order(1)}>
-                일상과 작업에 필요한 기능을 직접 만들고 자동화한 도구. 날짜는 한국 시간 기준 저장소 개설일.
+                일상과 작업에 필요한 기능을 직접 만들고 자동화한 도구.
               </p>
             </div>
             <div className="rows">
@@ -415,7 +415,7 @@ export default function Home() {
                 비공개 도구
               </h2>
               <p data-reveal style={order(1)}>
-                저장소는 GitHub 비공개로 유지됩니다. 이 목록의 제목·설명·링크는 공개되며, 저장소는 접근 권한이 있는 계정에서만 열 수 있습니다. 날짜는 한국 시간 기준 저장소 개설일.
+                저장소는 GitHub 비공개로 유지됩니다. 항목 설명과 링크는 공개되며, 저장소 내용은 접근 권한이 있는 계정에서만 볼 수 있습니다.
               </p>
             </div>
             <div className="rows">
