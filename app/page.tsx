@@ -78,7 +78,7 @@ const highSchoolProjects = [
     title: 'WARD — Walking Assistant pRojection Device',
     repo: 'WARD-Walking-Assistant-Projection-Device',
     date: '2026.07.23',
-    description: '2024년 충북과학고 3학년 때 제작한 웨어러블 보행 보조 장치. RealSense 깊이 센서로 계단·장애물의 지형 경계를 검출해 빔프로젝터로 지면에 직접 표시하며, 제45회 전국학생과학발명품경진대회 고등학교 부문 특상을 수상',
+    description: 'RealSense 깊이 센서로 계단·장애물의 경계를 검출하고, 빔프로젝터로 지면에 표시하는 웨어러블 보행 보조 장치.',
     href: 'https://github.com/leejinh0225/WARD-Walking-Assistant-Projection-Device',
   },
 ];
