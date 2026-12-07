@@ -48,10 +48,10 @@ const projects = [
   },
   {
     index: '03',
-    title: 'PnP Study',
+    title: 'PnP Study · 중단',
     repo: '2026-pnp-study',
     date: '2026.07.27',
-    description: 'ROS 2 기반 perception-to-manipulation 흐름을 익히는 Pick & Place 스터디',
+    description: 'ROS 2 기반 Pick & Place 시뮬레이션 스터디. Session 1~2까지 진행한 기록을 보존합니다.',
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-pnp-study',
   },
   {
