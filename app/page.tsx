@@ -32,14 +32,6 @@ const courses = [
 const projects = [
   {
     index: '01',
-    title: 'IT ARENA',
-    repo: '2026-IT-ARENA',
-    date: '2026.11.21',
-    description: '자율주행 차량의 센서 구성과 제어를 다루는 IT ARENA 프로젝트',
-    href: 'https://github.com/GIST-ISAAC-Robotics/2026-IT-ARENA',
-  },
-  {
-    index: '02',
     title: 'ROT3U Body Control',
     repo: 'Rot3u-body-control',
     date: '2026.10.05',
@@ -47,28 +39,36 @@ const projects = [
     href: 'https://github.com/leejinh0225/Rot3u-body-control',
   },
   {
+    index: '02',
+    title: 'IT ARENA',
+    repo: '2026-IT-ARENA',
+    date: '2026.08.30',
+    description: '자율주행 차량의 센서 구성과 제어를 다루는 IT ARENA 프로젝트',
+    href: 'https://github.com/GIST-ISAAC-Robotics/2026-IT-ARENA',
+  },
+  {
     index: '03',
     title: 'PnP Study',
     repo: '2026-pnp-study',
-    date: '2026.08.09',
+    date: '2026.07.27',
     description: 'ROS 2 기반 perception-to-manipulation 흐름을 익히는 Pick & Place 스터디',
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-pnp-study',
   },
   {
     index: '04',
-    title: 'Table Tennis Robot',
-    repo: 'takgu2025',
-    date: '2026.07.28',
-    description: '탁구 로봇의 스테레오 비전 코드 백업과 해설',
-    href: 'https://github.com/GIST-ISAAC-Robotics/takgu2025',
+    title: 'Drawing Machine',
+    repo: 'drawing-machine-gcode-tool',
+    date: '2026.07.24',
+    description: '드로잉 머신 시연을 위한 이미지–G-code 변환 도구',
+    href: 'https://github.com/GIST-ISAAC-Robotics/drawing-machine-gcode-tool',
   },
   {
     index: '05',
-    title: 'Drawing Machine',
-    repo: 'drawing-machine-gcode-tool',
-    date: '2026.07.25',
-    description: '드로잉 머신 시연을 위한 이미지–G-code 변환 도구',
-    href: 'https://github.com/GIST-ISAAC-Robotics/drawing-machine-gcode-tool',
+    title: 'Table Tennis Robot',
+    repo: 'takgu2025',
+    date: '2026.07.23',
+    description: '탁구 로봇의 스테레오 비전 코드 백업과 해설',
+    href: 'https://github.com/GIST-ISAAC-Robotics/takgu2025',
   },
 ];
 
@@ -77,7 +77,7 @@ const highSchoolProjects = [
     index: '01',
     title: 'WARD — Walking Assistant pRojection Device',
     repo: 'WARD-Walking-Assistant-Projection-Device',
-    date: '2026.12.08',
+    date: '2026.07.23',
     description: '2024년 충북과학고 3학년 때 제작한 웨어러블 보행 보조 장치. RealSense 깊이 센서로 계단·장애물의 지형 경계를 검출해 빔프로젝터로 지면에 직접 표시하며, 제45회 전국학생과학발명품경진대회 고등학교 부문 특상을 수상',
     href: 'https://github.com/leejinh0225/WARD-Walking-Assistant-Projection-Device',
   },
@@ -88,7 +88,7 @@ const tools = [
     index: '01',
     title: '아이폰 은행 알림 거래장부',
     repo: 'iphone-bank-alert-ledger',
-    date: '2026.12.07',
+    date: '2026.12.05',
     description: '카카오뱅크 앱 푸시를 비공개 Google Sheets에 자동 기록해 거래내역과 예산을 관리하는 개인 금융 자동화 도구',
     href: 'https://github.com/leejinh0225/iphone-bank-alert-ledger',
   },
@@ -97,19 +97,19 @@ const tools = [
 const privateTools = [
   {
     index: '01',
-    title: 'Pace · AI Usage Tracker',
-    repo: 'pace',
-    date: '2026.11.30',
-    description: 'ChatGPT·Gemini·Claude의 사용량과 초기화 주기를 자동 수집하고 계정별 사용 페이스를 비교하는 Chrome 확장 프로그램',
-    href: 'https://github.com/leejinh0225/pace',
+    title: 'Clarisse · Claude Workers',
+    repo: 'Clarisse-Claude-Workers',
+    date: '2026.10.01',
+    description: 'Codex에서 Claude Agent SDK와 Claude Code 기반 워커에 조사·구현·테스트를 위임하고 결과를 검토하는 로컬 오케스트레이션 도구',
+    href: 'https://github.com/leejinh0225/Clarisse-Claude-Workers',
   },
   {
     index: '02',
-    title: 'Clarisse · Claude Workers',
-    repo: 'Clarisse-Claude-Workers',
-    date: '2026.11.22',
-    description: 'Codex에서 Claude Agent SDK와 Claude Code 기반 워커에 조사·구현·테스트를 위임하고 결과를 검토하는 로컬 오케스트레이션 도구',
-    href: 'https://github.com/leejinh0225/Clarisse-Claude-Workers',
+    title: 'Pace · AI Usage Tracker',
+    repo: 'pace',
+    date: '2026.08.02',
+    description: 'ChatGPT·Gemini·Claude의 사용량과 초기화 주기를 자동 수집하고 계정별 사용 페이스를 비교하는 Chrome 확장 프로그램',
+    href: 'https://github.com/leejinh0225/pace',
   },
 ];
 
@@ -316,7 +316,7 @@ export default function Home() {
                 로봇 프로젝트
               </h2>
               <p data-reveal style={order(1)}>
-                동아리와 개인으로 진행한 로봇 프로젝트 저장소. 최근 코드 업데이트 순이며 날짜는 마지막 푸시 기준.
+                동아리와 개인으로 진행한 로봇 프로젝트 저장소. GitHub 저장소 개설 시각 기준 최신순이며, 날짜는 한국 시간 기준 개설일.
               </p>
             </div>
             <div className="rows">
@@ -349,7 +349,7 @@ export default function Home() {
                 고등학교 프로젝트
               </h2>
               <p data-reveal style={order(1)}>
-                충북과학고 재학 중 진행해 대회에 출품했던 프로젝트. 표시 날짜는 저장소의 마지막 코드 업데이트 기준.
+                충북과학고 재학 중 진행해 대회에 출품했던 프로젝트. 날짜는 한국 시간 기준 저장소 개설일.
               </p>
             </div>
             <div className="rows">
@@ -382,7 +382,7 @@ export default function Home() {
                 개인 도구
               </h2>
               <p data-reveal style={order(1)}>
-                일상과 작업에 필요한 기능을 직접 만들고 자동화한 도구. 날짜는 마지막 코드 푸시 기준.
+                일상과 작업에 필요한 기능을 직접 만들고 자동화한 도구. 날짜는 한국 시간 기준 저장소 개설일.
               </p>
             </div>
             <div className="rows">
@@ -415,7 +415,7 @@ export default function Home() {
                 비공개 도구
               </h2>
               <p data-reveal style={order(1)}>
-                저장소는 GitHub 비공개로 유지됩니다. 이 목록의 제목·설명·링크는 공개되며, 저장소는 접근 권한이 있는 계정에서만 열 수 있습니다. 날짜는 마지막 코드 푸시 기준.
+                저장소는 GitHub 비공개로 유지됩니다. 이 목록의 제목·설명·링크는 공개되며, 저장소는 접근 권한이 있는 계정에서만 열 수 있습니다. 날짜는 한국 시간 기준 저장소 개설일.
               </p>
             </div>
             <div className="rows">
