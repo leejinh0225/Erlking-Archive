@@ -130,8 +130,8 @@ export default function StudyPlan() {
         <div className="plan-exam-note">
           <strong>시험 일정 상태</strong>
           <span><b>공업수학</b> 12/16(수) 10:30–11:45 · 공식 확정</span>
-          <span><b>동역학</b> 12/14(월) · 중간고사 요일 배치에 따른 예상</span>
-          <span><b>유체역학</b> 12/17(목) · 중간고사 요일 배치에 따른 예상</span>
+          <span><b>동역학</b> 12/14(월) · 학교 시간표 배정 · 실제 시험 시간 미확정</span>
+          <span><b>유체역학</b> 12/17(목) · 학교 시간표 배정 · 실제 시험 시간 미확정</span>
         </div>
       </div>
     </section>
