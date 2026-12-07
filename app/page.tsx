@@ -35,7 +35,7 @@ const projects = [
     title: 'ROT3U Body Control',
     repo: 'Rot3u-body-control',
     date: '2026.10.05',
-    description: '웹캠 몸동작으로 ROT3U 로봇팔을 조종하는 Windows 도구. 가상 팔 연습, Arduino 실물 제어, 서보 보정 지원',
+    description: '웹캠 몸동작으로 ROT3U 로봇팔을 조종하는 Windows 도구입니다. 가상 팔 연습, Arduino 실물 제어, 서보 시험과 원점 기록을 지원합니다.',
     href: 'https://github.com/leejinh0225/Rot3u-body-control',
   },
   {
@@ -43,7 +43,7 @@ const projects = [
     title: 'IT ARENA',
     repo: '2026-IT-ARENA',
     date: '2026.08.30',
-    description: '자율주행 차량의 센서 구성과 제어를 다루는 IT ARENA 프로젝트',
+    description: '2026 IT ARENA 자율주행 경주 프로젝트. 센서 기반 주행 제어, 차량 설계와 Gazebo 시뮬레이션 기록.',
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-IT-ARENA',
   },
   {
@@ -51,7 +51,7 @@ const projects = [
     title: 'PnP Study · 중단',
     repo: '2026-pnp-study',
     date: '2026.07.27',
-    description: 'ROS 2 기반 Pick & Place 시뮬레이션 스터디. Session 1~2까지 진행한 기록을 보존합니다.',
+    description: 'ROS 2, Gazebo, MoveIt 2와 RGB-D 카메라를 활용한 픽앤플레이스 스터디의 실습 가이드와 진행 기록입니다.',
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-pnp-study',
   },
   {
@@ -59,7 +59,7 @@ const projects = [
     title: 'Drawing Machine',
     repo: 'drawing-machine-gcode-tool',
     date: '2026.07.24',
-    description: '드로잉 머신 시연을 위한 이미지–G-code 변환 도구',
+    description: '2025 겨울방학 활동으로 진행한 드로잉 머신의 2026 MRE DAY 시연용 이미지-GCODE 변환 도구',
     href: 'https://github.com/GIST-ISAAC-Robotics/drawing-machine-gcode-tool',
   },
   {
@@ -67,7 +67,7 @@ const projects = [
     title: 'Table Tennis Robot',
     repo: 'takgu2025',
     date: '2026.07.23',
-    description: '탁구 로봇의 스테레오 비전 코드 백업과 해설',
+    description: '2025 ISAAC TOAST 탁구 로봇 비전 코드 백업 및 해설',
     href: 'https://github.com/GIST-ISAAC-Robotics/takgu2025',
   },
 ];
