@@ -35,7 +35,7 @@ const projects = [
     title: 'ROT3U Body Control',
     repo: 'Rot3u-body-control',
     date: '2026.10.05',
-    description: '웹캠 몸동작으로 ROT3U 로봇팔을 조종하는 Windows 도구입니다. 가상 팔 연습, Arduino 실물 제어, 서보 시험과 원점 기록을 지원합니다.',
+    description: '웹캠 몸동작으로 ROT3U 로봇팔을 조종하는 Windows 도구입니다. 가상 팔 연습, Arduino 실물 제어, 서보 시험과 원점 기록을 지원합니다',
     href: 'https://github.com/leejinh0225/Rot3u-body-control',
   },
   {
@@ -43,7 +43,7 @@ const projects = [
     title: 'IT ARENA',
     repo: '2026-IT-ARENA',
     date: '2026.08.30',
-    description: '2026 IT ARENA 자율주행 경주 프로젝트. 센서 기반 주행 제어, 차량 설계와 Gazebo 시뮬레이션 기록.',
+    description: '2026 IT ARENA 자율주행 경주 프로젝트. 센서 기반 주행 제어, 차량 설계와 Gazebo 시뮬레이션 기록',
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-IT-ARENA',
   },
   {
@@ -51,7 +51,7 @@ const projects = [
     title: 'PnP Study · 중단',
     repo: '2026-pnp-study',
     date: '2026.07.27',
-    description: 'ROS 2, Gazebo, MoveIt 2와 RGB-D 카메라를 활용한 픽앤플레이스 스터디의 실습 가이드와 진행 기록입니다.',
+    description: 'ROS 2, Gazebo, MoveIt 2와 RGB-D 카메라를 활용한 픽앤플레이스 스터디의 실습 가이드와 진행 기록입니다',
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-pnp-study',
   },
   {
@@ -78,7 +78,7 @@ const highSchoolProjects = [
     title: 'WARD — Walking Assistant pRojection Device',
     repo: 'WARD-Walking-Assistant-Projection-Device',
     date: '2026.07.23',
-    description: 'RealSense 깊이 센서로 계단·장애물의 경계를 검출하고, 빔프로젝터로 지면에 표시하는 웨어러블 보행 보조 장치.',
+    description: 'RealSense 깊이 센서로 계단·장애물의 경계를 검출하고, 빔프로젝터로 지면에 표시하는 웨어러블 보행 보조 장치',
     href: 'https://github.com/leejinh0225/WARD-Walking-Assistant-Projection-Device',
   },
 ];
