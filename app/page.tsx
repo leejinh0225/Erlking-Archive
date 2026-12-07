@@ -64,6 +64,17 @@ const projects = [
   },
 ];
 
+const tools = [
+  {
+    index: '01',
+    title: '아이폰 은행 알림 거래장부',
+    repo: 'iphone-bank-alert-ledger',
+    date: '2026.12.05',
+    description: '카카오뱅크 앱 푸시를 비공개 Google Sheets에 자동 기록해 거래내역과 예산을 관리하는 개인 금융 자동화 도구',
+    href: 'https://github.com/leejinh0225/iphone-bank-alert-ledger',
+  },
+];
+
 const marqueeWords = ['강의 노트', '문제 풀이', '로봇 비전', '코드 해설'];
 
 const order = (i: number) => ({ '--i': i }) as CSSProperties;
@@ -99,6 +110,7 @@ export default function Home() {
             <a href="#plan">시험 계획</a>
             <a href="#study">학습 노트</a>
             <a href="#projects">프로젝트</a>
+            <a href="#tools">개인 도구</a>
             <span className="nav-dot" aria-hidden="true" />
           </nav>
           <span className="spacer" />
@@ -142,7 +154,10 @@ export default function Home() {
             <a href="#projects" style={order(2)}>
               프로젝트
             </a>
-            <a href="https://github.com/leejinh0225" target="_blank" rel="noreferrer" style={order(3)}>
+            <a href="#tools" style={order(3)}>
+              개인 도구
+            </a>
+            <a href="https://github.com/leejinh0225" target="_blank" rel="noreferrer" style={order(4)}>
               GitHub
             </a>
           </div>
@@ -182,6 +197,9 @@ export default function Home() {
               </span>
               <span>
                 로봇 프로젝트<b className="num">{projects.length}개</b>
+              </span>
+              <span>
+                개인 도구<b className="num">{tools.length}개</b>
               </span>
             </p>
           </div>
@@ -260,6 +278,39 @@ export default function Home() {
                   <span className="row-meta">
                     <span>{p.date}</span>
                     <span>{p.repo}</span>
+                  </span>
+                  <span className="row-arrow" aria-hidden="true">
+                    <span>↗</span>
+                    <span>↗</span>
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ============================ PERSONAL TOOLS ============================ */}
+        <section className="block" id="tools" aria-labelledby="tools-title">
+          <div className="wrap">
+            <div className="sec-head">
+              <h2 className="title" id="tools-title" data-reveal>
+                개인 도구
+              </h2>
+              <p data-reveal style={order(1)}>
+                일상과 작업에 필요한 기능을 직접 만들고 자동화한 도구.
+              </p>
+            </div>
+            <div className="rows">
+              {tools.map((tool, i) => (
+                <a className="row" href={tool.href} target="_blank" rel="noreferrer" key={tool.repo} data-reveal style={order(i)}>
+                  <span className="row-i">{tool.index}</span>
+                  <span className="row-main">
+                    <strong>{tool.title}</strong>
+                    <span>{tool.description}</span>
+                  </span>
+                  <span className="row-meta">
+                    <span>{tool.date}</span>
+                    <span>{tool.repo}</span>
                   </span>
                   <span className="row-arrow" aria-hidden="true">
                     <span>↗</span>
