@@ -32,6 +32,14 @@ const courses = [
 const projects = [
   {
     index: '01',
+    title: 'ROT3U Body Control',
+    repo: 'Rot3u-body-control',
+    date: '2026.10.05',
+    description: '웹캠 몸동작으로 ROT3U 로봇팔을 조종하는 Windows 도구. 가상 팔 연습, Arduino 실물 제어, 서보 보정 지원',
+    href: 'https://github.com/leejinh0225/Rot3u-body-control',
+  },
+  {
+    index: '02',
     title: 'IT ARENA',
     repo: '2026-IT-ARENA',
     date: '2026.08.30',
@@ -39,7 +47,7 @@ const projects = [
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-IT-ARENA',
   },
   {
-    index: '02',
+    index: '03',
     title: 'PnP Study',
     repo: '2026-pnp-study',
     date: '2026.07.26',
@@ -47,7 +55,7 @@ const projects = [
     href: 'https://github.com/GIST-ISAAC-Robotics/2026-pnp-study',
   },
   {
-    index: '03',
+    index: '04',
     title: 'Drawing Machine',
     repo: 'drawing-machine-gcode-tool',
     date: '2026.07.24',
@@ -55,7 +63,7 @@ const projects = [
     href: 'https://github.com/GIST-ISAAC-Robotics/drawing-machine-gcode-tool',
   },
   {
-    index: '04',
+    index: '05',
     title: 'Table Tennis Robot',
     repo: 'takgu2025',
     date: '2026.07.22',
@@ -72,6 +80,25 @@ const tools = [
     date: '2026.12.05',
     description: '카카오뱅크 앱 푸시를 비공개 Google Sheets에 자동 기록해 거래내역과 예산을 관리하는 개인 금융 자동화 도구',
     href: 'https://github.com/leejinh0225/iphone-bank-alert-ledger',
+  },
+];
+
+const privateTools = [
+  {
+    index: '01',
+    title: 'Clarisse · Claude Workers',
+    repo: 'Clarisse-Claude-Workers',
+    date: '2026.10.01',
+    description: 'Codex에서 Claude Agent SDK와 Claude Code 기반 워커에 조사·구현·테스트를 위임하고 결과를 검토하는 로컬 오케스트레이션 도구',
+    href: 'https://github.com/leejinh0225/Clarisse-Claude-Workers',
+  },
+  {
+    index: '02',
+    title: 'Pace · AI Usage Tracker',
+    repo: 'pace',
+    date: '2026.08.02',
+    description: 'ChatGPT·Gemini·Claude의 사용량과 초기화 주기를 자동 수집하고 계정별 사용 페이스를 비교하는 Chrome 확장 프로그램',
+    href: 'https://github.com/leejinh0225/pace',
   },
 ];
 
@@ -111,6 +138,7 @@ export default function Home() {
             <a href="#study">학습 노트</a>
             <a href="#projects">프로젝트</a>
             <a href="#tools">개인 도구</a>
+            <a href="#private-tools">비공개 도구</a>
             <span className="nav-dot" aria-hidden="true" />
           </nav>
           <span className="spacer" />
@@ -157,7 +185,10 @@ export default function Home() {
             <a href="#tools" style={order(3)}>
               개인 도구
             </a>
-            <a href="https://github.com/leejinh0225" target="_blank" rel="noreferrer" style={order(4)}>
+            <a href="#private-tools" style={order(4)}>
+              비공개 도구
+            </a>
+            <a href="https://github.com/leejinh0225" target="_blank" rel="noreferrer" style={order(5)}>
               GitHub
             </a>
           </div>
@@ -200,6 +231,9 @@ export default function Home() {
               </span>
               <span>
                 개인 도구<b className="num">{tools.length}개</b>
+              </span>
+              <span>
+                비공개 도구<b className="num">{privateTools.length}개</b>
               </span>
             </p>
           </div>
@@ -264,7 +298,7 @@ export default function Home() {
                 로봇 프로젝트
               </h2>
               <p data-reveal style={order(1)}>
-                GIST-ISAAC-Robotics에 올린 동아리 프로젝트 저장소. 최근에 만든 순서.
+                동아리와 개인으로 진행한 로봇 프로젝트 저장소. 최근에 만든 순서.
               </p>
             </div>
             <div className="rows">
@@ -311,6 +345,39 @@ export default function Home() {
                   <span className="row-meta">
                     <span>{tool.date}</span>
                     <span>{tool.repo}</span>
+                  </span>
+                  <span className="row-arrow" aria-hidden="true">
+                    <span>↗</span>
+                    <span>↗</span>
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ============================ PRIVATE TOOLS ============================ */}
+        <section className="block" id="private-tools" aria-labelledby="private-tools-title">
+          <div className="wrap">
+            <div className="sec-head">
+              <h2 className="title" id="private-tools-title" data-reveal>
+                비공개 도구
+              </h2>
+              <p data-reveal style={order(1)}>
+                저장소는 GitHub 비공개로 유지됩니다. 이 목록의 제목·설명·링크는 공개되며, 저장소는 접근 권한이 있는 계정에서만 열 수 있습니다.
+              </p>
+            </div>
+            <div className="rows">
+              {privateTools.map((tool, i) => (
+                <a className="row" href={tool.href} target="_blank" rel="noreferrer" key={tool.repo} data-reveal style={order(i)}>
+                  <span className="row-i">{tool.index}</span>
+                  <span className="row-main">
+                    <strong>{tool.title}</strong>
+                    <span>{tool.description}</span>
+                  </span>
+                  <span className="row-meta">
+                    <span>{tool.date}</span>
+                    <span>{tool.repo} · Private</span>
                   </span>
                   <span className="row-arrow" aria-hidden="true">
                     <span>↗</span>
