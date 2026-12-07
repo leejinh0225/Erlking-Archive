@@ -72,6 +72,17 @@ const projects = [
   },
 ];
 
+const highSchoolProjects = [
+  {
+    index: '01',
+    title: 'WARD — Walking Assistant pRojection Device',
+    repo: 'WARD-Walking-Assistant-Projection-Device',
+    date: '2026.12.08',
+    description: '2024년 충북과학고 3학년 때 제작한 웨어러블 보행 보조 장치. RealSense 깊이 센서로 계단·장애물의 지형 경계를 검출해 빔프로젝터로 지면에 직접 표시하며, 제45회 전국학생과학발명품경진대회 고등학교 부문 특상을 수상',
+    href: 'https://github.com/leejinh0225/WARD-Walking-Assistant-Projection-Device',
+  },
+];
+
 const tools = [
   {
     index: '01',
@@ -137,6 +148,7 @@ export default function Home() {
             <a href="#plan">시험 계획</a>
             <a href="#study">학습 노트</a>
             <a href="#projects">프로젝트</a>
+            <a href="#high-school-projects">고등학교 프로젝트</a>
             <a href="#tools">개인 도구</a>
             <a href="#private-tools">비공개 도구</a>
             <span className="nav-dot" aria-hidden="true" />
@@ -182,7 +194,10 @@ export default function Home() {
             <a href="#projects" style={order(2)}>
               프로젝트
             </a>
-            <a href="#tools" style={order(3)}>
+            <a href="#high-school-projects" style={order(3)}>
+              고등학교 프로젝트
+            </a>
+            <a href="#tools" style={order(4)}>
               개인 도구
             </a>
             <a href="#private-tools" style={order(4)}>
@@ -228,6 +243,9 @@ export default function Home() {
               </span>
               <span>
                 로봇 프로젝트<b className="num">{projects.length}개</b>
+              </span>
+              <span>
+                고등학교 프로젝트<b className="num">{highSchoolProjects.length}개</b>
               </span>
               <span>
                 개인 도구<b className="num">{tools.length}개</b>
@@ -312,6 +330,39 @@ export default function Home() {
                   <span className="row-meta">
                     <span>{p.date}</span>
                     <span>{p.repo}</span>
+                  </span>
+                  <span className="row-arrow" aria-hidden="true">
+                    <span>↗</span>
+                    <span>↗</span>
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ============================ HIGH SCHOOL PROJECTS ============================ */}
+        <section className="block" id="high-school-projects" aria-labelledby="high-school-projects-title">
+          <div className="wrap">
+            <div className="sec-head">
+              <h2 className="title" id="high-school-projects-title" data-reveal>
+                고등학교 프로젝트
+              </h2>
+              <p data-reveal style={order(1)}>
+                충북과학고 재학 중 진행해 대회에 출품했던 프로젝트. 표시 날짜는 저장소의 마지막 코드 업데이트 기준.
+              </p>
+            </div>
+            <div className="rows">
+              {highSchoolProjects.map((project, i) => (
+                <a className="row" href={project.href} target="_blank" rel="noreferrer" key={project.repo} data-reveal style={order(i)}>
+                  <span className="row-i">{project.index}</span>
+                  <span className="row-main">
+                    <strong>{project.title}</strong>
+                    <span>{project.description}</span>
+                  </span>
+                  <span className="row-meta">
+                    <span>{project.date}</span>
+                    <span>{project.repo}</span>
                   </span>
                   <span className="row-arrow" aria-hidden="true">
                     <span>↗</span>
