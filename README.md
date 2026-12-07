@@ -7,7 +7,7 @@
 ## Contents
 
 - Study: MC2202 Engineering Mathematics II, MC2103 Dynamics, MC2102 Fluid Mechanics
-- Projects: ROT3U Body Control, IT ARENA, PnP Study, Drawing Machine, Table Tennis Robot
+- Projects: ROT3U Body Control, IT ARENA, PnP Study (Session 1~2 진행 후 중단), Drawing Machine, Table Tennis Robot
 - High School Projects: WARD — Walking Assistant pRojection Device
 - Personal Tools: 아이폰 은행 알림 거래장부
 - Private Tools: Clarisse · Claude Workers, Pace · AI Usage Tracker
