@@ -30,12 +30,12 @@ export const plan: PlanDay[] = [
   { date: '2026-12-11', subject: 'fluid', title: 'Lecture 11 → Lecture 12 → Lecture 14 · 외부유동·포텐셜 유동', amount: '29 + 19 + 33쪽 · 81쪽' },
   { date: '2026-12-12', subject: 'dyn', title: 'Lecture 15 · 평면 운동의 충격량과 운동량', amount: '106장' },
   { date: '2026-12-13', subject: 'dyn', title: '동역학 · 기말 직전 정리', amount: '강의 예제 재풀이 · 족보 · 오답', kind: 'review' },
-  { date: '2026-12-14', subject: 'dyn', title: '동역학 기말고사', amount: '09:00 예상', kind: 'exam', note: '월요일 배치 및 중간고사 시간 기준 추정' },
+  { date: '2026-12-14', subject: 'dyn', title: '동역학 기말고사', amount: '09:00–11:45 · 기계동 114호', kind: 'exam', note: '학교 기말 시간표 배정 기준 · 실제 시험 시간 미확정' },
   { date: '2026-12-14', subject: 'fluid', title: '유체역학 · 기말 직전 정리', amount: '시험 종료 후 · 강의 예제 · 족보 · 오답', kind: 'review' },
   { date: '2026-12-15', subject: 'math', title: '공업수학 II · 기말 직전 정리', amount: '강의 예제 재풀이 · 족보 · 오답', kind: 'review' },
   { date: '2026-12-16', subject: 'math', title: '공업수학 II 기말고사', amount: '10:30–11:45 · 기계동 114호', kind: 'exam', note: '공식 확정' },
   { date: '2026-12-16', subject: 'fluid', title: '유체역학 · 기말 직전 정리', amount: '공수 시험 종료 후 · 강의 예제 · 족보 · 오답', kind: 'review' },
-  { date: '2026-12-17', subject: 'fluid', title: '유체역학 기말고사', amount: '13:00 예상', kind: 'exam', note: '목요일 배치 및 중간고사 시간 기준 추정' },
+  { date: '2026-12-17', subject: 'fluid', title: '유체역학 기말고사', amount: '13:00–15:45 · 대학 C동 104호', kind: 'exam', note: '학교 기말 시간표 배정 기준 · 실제 시험 시간 미확정' },
 ];
 
 export const workload = [
